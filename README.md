@@ -1,7 +1,7 @@
 - Mike CUI
 - Interested in Linux, Python & VBA
 - Currently learning Machine Learning
-- How to reach me ...kkichum@yahoo.com
+- How to reach me ...
 
 <!---
 Mike-CUI0/Mike-CUI0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
